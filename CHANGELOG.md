@@ -2,6 +2,14 @@
 
 All notable changes to `filament-printable` will be documented in this file.
 
+## v1.1.0 - 2026-12-09
+
+### What's Changed
+
+* feat: support laravel 13 by @vanneszias in https://github.com/statikbe/filament-printable/pull/2
+
+**Full Changelog**: https://github.com/statikbe/filament-printable/compare/v1.0.0...v1.1.0
+
 ## v1.0.0 - 2026-09-04
 
 ### What's Changed
